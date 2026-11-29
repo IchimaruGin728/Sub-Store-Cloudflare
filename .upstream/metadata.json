@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-11-28T17:35:08.787Z",
+  "checkedAt": "2026-11-29T17:54:24.154Z",
   "timezone": "Asia/Singapore",
-  "cloudflareVersion": "26.48.6",
-  "packageVersion": "26.48.6",
-  "previousCloudflareVersion": "26.48.5",
+  "cloudflareVersion": "26.49.1",
+  "packageVersion": "26.49.1",
+  "previousCloudflareVersion": "26.48.6",
   "versioning": {
     "scheme": "YY.ISO_WEEK.UPDATE",
     "update": "increments only when monitored upstream releases change in the same ISO week"
   },
   "recentWindow": {
-    "since": "2026-11-21T17:35:08.787Z",
-    "until": "2026-11-28T17:35:08.787Z"
+    "since": "2026-11-22T17:54:24.154Z",
+    "until": "2026-11-29T17:54:24.154Z"
   },
   "backend": {
     "repo": "sub-store-org/Sub-Store",
-    "tagName": "2.44.33",
-    "name": "2.44.33",
-    "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.33",
-    "publishedAt": "2026-11-28T17:00:48Z"
+    "tagName": "2.44.35",
+    "name": "2.44.35",
+    "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.35",
+    "publishedAt": "2026-11-29T08:02:54Z"
   },
   "frontend": {
     "repo": "sub-store-org/Sub-Store-Front-End",
@@ -28,6 +28,20 @@
   },
   "recent": {
     "backend": [
+      {
+        "repo": "sub-store-org/Sub-Store",
+        "tagName": "2.44.35",
+        "name": "2.44.35",
+        "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.35",
+        "publishedAt": "2026-11-29T08:02:54Z"
+      },
+      {
+        "repo": "sub-store-org/Sub-Store",
+        "tagName": "2.44.34",
+        "name": "2.44.34",
+        "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.34",
+        "publishedAt": "2026-11-29T06:25:56Z"
+      },
       {
         "repo": "sub-store-org/Sub-Store",
         "tagName": "2.44.33",
@@ -76,27 +90,6 @@
         "name": "2.44.27",
         "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.27",
         "publishedAt": "2026-11-23T14:52:21Z"
-      },
-      {
-        "repo": "sub-store-org/Sub-Store",
-        "tagName": "2.44.26",
-        "name": "2.44.26",
-        "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.26",
-        "publishedAt": "2026-11-22T14:23:19Z"
-      },
-      {
-        "repo": "sub-store-org/Sub-Store",
-        "tagName": "2.44.25",
-        "name": "2.44.25",
-        "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.25",
-        "publishedAt": "2026-11-22T11:28:25Z"
-      },
-      {
-        "repo": "sub-store-org/Sub-Store",
-        "tagName": "2.44.24",
-        "name": "2.44.24",
-        "htmlUrl": "https://github.com/sub-store-org/Sub-Store/releases/tag/2.44.24",
-        "publishedAt": "2026-11-22T10:08:56Z"
       }
     ],
     "frontend": [
@@ -124,7 +117,7 @@
     ]
   },
   "previous": {
-    "backend": "2.44.31",
-    "frontend": "2.34.5"
+    "backend": "2.44.33",
+    "frontend": "2.34.6"
   }
 }
